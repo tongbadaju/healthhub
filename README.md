@@ -152,4 +152,8 @@ curl -X POST http://localhost:8000/api/auth/register/ \
 
 - All patient-related endpoints are scoped to the authenticated user.  
 - Doctor endpoints are globally accessible to authenticated users.  
-- Duplicate doctor-patient mappings are prevented via validation.  
+- Duplicate doctor-patient mappings are prevented via validation.
+
+## License
+
+This project is licensed under the MIT License - see the See the [LICENSE](LICENSE) file for details.
